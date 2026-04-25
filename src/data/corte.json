@@ -1,0 +1,18 @@
+{
+  "minimoFatias": 50,
+  "incremento": 10,
+  "tipos": [
+    {
+      "id": "tradicional",
+      "nome": "Tradicional",
+      "precoPorFatia": 6.50,
+      "descricao": "Recheios clássicos artesanais"
+    },
+    {
+      "id": "especial",
+      "nome": "Especial",
+      "precoPorFatia": 7.80,
+      "descricao": "Recheios premium selecionados"
+    }
+  ]
+}

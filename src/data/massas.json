@@ -1,0 +1,16 @@
+[
+  {
+    "id": "branca",
+    "nome": "Massa Branca",
+    "descricao": "Massa leve e delicada, base perfeita para recheios suaves",
+    "imagem": "/massa-branca.png",
+    "cor": "#FDF6EC"
+  },
+  {
+    "id": "chocolate",
+    "nome": "Massa Chocolate",
+    "descricao": "Massa intensa de chocolate meio amargo, para os apaixonados por cacau",
+    "imagem": "/massa-chocolate.png",
+    "cor": "#5C2A18"
+  }
+]

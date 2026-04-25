@@ -1,0 +1,27 @@
+{
+  "whatsapp": {
+    "numero": "5521973255504",
+    "numeroFormatado": "(21) 97325-5504"
+  },
+  "meses": [
+    "Janeiro", "Fevereiro", "Março", "Abril",
+    "Maio", "Junho", "Julho", "Agosto",
+    "Setembro", "Outubro", "Novembro", "Dezembro"
+  ],
+  "microinteracoes": [
+    "Humm... esse recheio é uma delícia 😋",
+    "Que combinação deliciosa! 😍",
+    "Perfeito! Você tem bom gosto 😍",
+    "Vai ficar uma delícia! 😋",
+    "Esse sabor é irresistível! 🤤",
+    "Escolha de quem entende! 😋"
+  ],
+  "descontoAcetato": 10,
+  "frases": {
+    "hero": "Onde cada receita nasce do amor e cada bolo conta uma história",
+    "andar": "Porque celebrar a vida merece o melhor",
+    "corte": "Fatias individuais, embaladas com carinho em marmitinhas elegantes",
+    "fechamento": "Pronto para criar o seu momento especial?",
+    "subfechamento": "Fale com a Amanda"
+  }
+}

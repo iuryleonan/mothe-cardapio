@@ -1,0 +1,32 @@
+[
+  {
+    "id": "15cm",
+    "diametro": "15 cm",
+    "fatias": 15,
+    "descricao": "Ideal para festas íntimas",
+    "precos": {
+      "tradicional": 130,
+      "especial": 150
+    }
+  },
+  {
+    "id": "20cm",
+    "diametro": "20 cm",
+    "fatias": 28,
+    "descricao": "Perfeito para festas familiares",
+    "precos": {
+      "tradicional": 170,
+      "especial": 190
+    }
+  },
+  {
+    "id": "25cm",
+    "diametro": "25 cm",
+    "fatias": 42,
+    "descricao": "Para festas e eventos maiores",
+    "precos": {
+      "tradicional": 290,
+      "especial": 330
+    }
+  }
+]

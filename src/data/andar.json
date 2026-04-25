@@ -1,0 +1,29 @@
+[
+  {
+    "id": "43-fatias",
+    "fatias": 43,
+    "descricao": "Para celebrações elegantes",
+    "precos": {
+      "tradicional": 300,
+      "especial": 340
+    }
+  },
+  {
+    "id": "55-fatias",
+    "fatias": 55,
+    "descricao": "Para festas de médio porte",
+    "precos": {
+      "tradicional": 420,
+      "especial": 480
+    }
+  },
+  {
+    "id": "70-fatias",
+    "fatias": 70,
+    "descricao": "Para grandes eventos",
+    "precos": {
+      "tradicional": 460,
+      "especial": 530
+    }
+  }
+]

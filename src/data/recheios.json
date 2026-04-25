@@ -1,0 +1,19 @@
+{
+  "tradicionais": [
+    { "id": "amendoim",           "nome": "Amendoim",                    "imagem": "/recheio-amendoim.png",           "categoria": "tradicional" },
+    { "id": "beijinho",           "nome": "Beijinho",                    "imagem": "/recheio-beijinho.png",           "categoria": "tradicional" },
+    { "id": "brigadeiro",         "nome": "Brigadeiro 50%",              "imagem": "/recheio-brigadeiro.png",         "categoria": "tradicional" },
+    { "id": "brigadeiro-maracuja","nome": "Brigadeiro de Maracujá",      "imagem": "/recheio-brigadeiro-maracuja.png","categoria": "tradicional" },
+    { "id": "brigadeiro-ninho",   "nome": "Brigadeiro de Ninho",         "imagem": "/recheio-brigadeiro-ninho.png",   "categoria": "tradicional" },
+    { "id": "doce-leite",         "nome": "Doce de Leite",               "imagem": "/recheio-doce-leite.png",         "categoria": "tradicional" },
+    { "id": "doce-leite-coco",    "nome": "Doce de Leite c/ Coco",       "imagem": "/recheio-doce-leite-coco.png",    "categoria": "tradicional" }
+  ],
+  "especiais": [
+    { "id": "abacaxi-coco",         "nome": "Abacaxi c/ Coco",              "imagem": "/recheio-abacaxi-coco.png",         "categoria": "especial" },
+    { "id": "brigadeiro-nutella",   "nome": "Brigadeiro de Nutella",        "imagem": "/recheio-brigadeiro-nutella.png",   "categoria": "especial" },
+    { "id": "doce-leite-ameixas",   "nome": "Doce de Leite c/ Ameixas",    "imagem": "/recheio-doce-leite-ameixas.png",   "categoria": "especial" },
+    { "id": "ninho-abacaxi",        "nome": "Ninho c/ Abacaxi",            "imagem": "/recheio-ninho-abacaxi.png",        "categoria": "especial" },
+    { "id": "ninho-morango",        "nome": "Ninho c/ Geleia de Morango",  "imagem": "/recheio-ninho-morango.png",        "categoria": "especial" },
+    { "id": "oreo",                 "nome": "Oreo",                        "imagem": "/recheio-oreo.png",                 "categoria": "especial" }
+  ]
+}

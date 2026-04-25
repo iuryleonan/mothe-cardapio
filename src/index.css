@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Reset & Base ─────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /*
+   * 16 px é o padrão universal dos browsers — mantém proporções corretas
+   * em todos os celulares. Os elementos que precisavam ser maiores foram
+   * aumentados individualmente em cada componente.
+   */
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background-color: #2A0F08;
+  color: #F5ECD7;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.5;
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100dvh;
+}
+
+/* ─── Scrollbar Premium ────────────────────────────── */
+::-webkit-scrollbar        { width: 4px; }
+::-webkit-scrollbar-track  { background: #2A0F08; }
+::-webkit-scrollbar-thumb  { background: #D4943A; border-radius: 2px; }
+
+/* ─── App Container ────────────────────────────────── */
+.app-container {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  position: relative;
+  background: linear-gradient(180deg, #3D1A10 0%, #2A0F08 100%);
+}
+
+/* ─── Linha Decorativa Dourada ─────────────────────── */
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #D4943A, #E8B96A, #D4943A, transparent);
+  margin: 0 auto;
+  opacity: 0.7;
+}
+
+/* ─── Ornamento de Diamante ────────────────────────── */
+.diamond-ornament::before,
+.diamond-ornament::after {
+  content: '◆';
+  color: #D4943A;
+  font-size: 8px;
+  opacity: 0.7;
+  margin: 0 8px;
+}
+
+/* ─── Botões ───────────────────────────────────────── */
+.btn-gold {
+  background: linear-gradient(135deg, #D4943A 0%, #E8B96A 50%, #D4943A 100%);
+  background-size: 200% auto;
+  color: #2A0F08;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-gold:hover {
+  background-position: right center;
+  box-shadow: 0 0 24px rgba(212, 148, 58, 0.5);
+  transform: translateY(-1px);
+}
+
+.btn-whatsapp {
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: white;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+}
+
+/* ─── Cards de Seleção ─────────────────────────────── */
+.selection-card {
+  border: 1px solid rgba(212, 148, 58, 0.2);
+  background: rgba(92, 42, 24, 0.5);
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.selection-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(212,148,58,0.1) 0%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.selection-card:hover::before,
+.selection-card.selected::before {
+  opacity: 1;
+}
+
+.selection-card:hover {
+  border-color: rgba(212, 148, 58, 0.6);
+  transform: scale(1.02);
+  box-shadow: 0 0 20px rgba(212, 148, 58, 0.3);
+}
+
+.selection-card.selected {
+  border-color: #D4943A;
+  box-shadow: 0 0 0 2px rgba(212,148,58,0.4), 0 0 20px rgba(212,148,58,0.3);
+}
+
+/* ─── Modal Overlay ────────────────────────────────── */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(4px);
+  z-index: 50;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.modal-sheet {
+  width: 100%;
+  max-width: 480px;
+  max-height: 90dvh;
+  overflow-y: auto;
+  background: linear-gradient(180deg, #5C2A18 0%, #3D1A10 100%);
+  border-radius: 24px 24px 0 0;
+  border-top: 1px solid rgba(212, 148, 58, 0.3);
+}
+
+/* ─── Microinteração ───────────────────────────────── */
+.micro-interaction {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+/* ─── Halo dourado atrás do logo ───────────────────── */
+.logo-halo {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212,148,58,0.15) 0%, transparent 70%);
+  animation: pulseGold 4s ease-in-out infinite;
+}
+
+@keyframes pulseGold {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50%       { opacity: 0.6; transform: scale(1.05); }
+}
+
+/* ─── Assinatura ────────────────────────────────────── */
+.assinatura {
+  font-family: 'Great Vibes', cursive;
+  color: #FFFFFF;
+  font-size: 32px;
+  display: inline-block;
+  transform: none;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+/* ─── Preço Destacado ──────────────────────────────── */
+.preco-destaque {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  color: #D4943A;
+  text-shadow: 0 0 12px rgba(212,148,58,0.4);
+}
+
+/* ─── Texto com Gradiente Dourado ──────────────────── */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #D4943A, #E8B96A, #F5D28E);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ─── Animação de Flutuação ────────────────────────── */
+.ornament-float {
+  animation: float 6s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-8px); }
+}
+
+/* ─── Touch Targets ────────────────────────────────── */
+/* 52 px é mais confortável para todos os tamanhos de mão, inclusive idosos */
+button, [role="button"] {
+  min-height: 52px;
+  min-width: 44px;
+}
+
+/* Cards de seleção nunca ficam menores do que um toque confortável */
+.selection-card {
+  min-height: 56px;
+}
